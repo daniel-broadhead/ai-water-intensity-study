@@ -36,6 +36,10 @@ As AI adoption accelerates, attention has shifted toward its environmental footp
 - Data engineering pipelines
 - Public infrastructure datasets
 
+## Example Findings
+![Water Usage Trend](image.png)
+
+
 ## Author
 Daniel Broadhead  
 MS Computer Science – CU Boulder (in progress)
